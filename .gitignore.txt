@@ -1,0 +1,92 @@
+# =====================================
+# FRONTEND (React / Vite / TypeScript)
+# =====================================
+
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# =====================================
+# BACKEND (Python / FastAPI)
+# =====================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python packaging
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# =====================================
+# DATABASE
+# =====================================
+
+*.sqlite3
+*.db
+
+# Alembic migrations cache (ако използваш)
+alembic/versions/__pycache__/
+
+# =====================================
+# IDE / EDITORS
+# =====================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# OS FILES
+# =====================================
+
+.DS_Store
+Thumbs.db
+
+# =====================================
+# LOGS
+# =====================================
+
+*.log
+logs/
+
+# =====================================
+# TEST / COVERAGE
+# =====================================
+
+.coverage
+htmlcov/
+coverage/
+
+# =====================================
+# Docker (ако добавиш по-късно)
+# =====================================
+
+.docker/
+
+# =====================================
+# Misc
+# =====================================
+
+*.tmp
+*.bak
